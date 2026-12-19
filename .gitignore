@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Backend - Laravel
+vendor/
+.phpunit.result.cache
+.phpunit.cache/
+backend/bootstrap/cache/*.php
+
+backend/storage/oauth-*.key
+
+# Frontend - Vue.js
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.sql
+*.log
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+
+# Local AI context
+.ai-context/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
